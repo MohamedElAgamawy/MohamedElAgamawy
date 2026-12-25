@@ -1,4 +1,4 @@
-<a href="https://mohamedelagamawy.github.io/"><img src="img/banner.webp" width="100%" alt="Mohamed El Agamawy, Senior Software Test Engineer in Cairo. Playwright, Selenium, Cucumber, Java, TestNG, Rest Assured, JMeter, Postman, Python, TypeScript"></a>
+<a href="https://mohamedelagamawy.github.io/"><img src="img/header.webp" width="100%" alt="Mohamed El Agamawy, Senior Software Test Engineer in Cairo. Playwright, Selenium, Cucumber, Java, TestNG, Rest Assured, JMeter, Postman, Python, TypeScript"></a>
 
 <p><a href="https://mohamedelagamawy.github.io/"><img src="img/portfolio.webp" height="46" alt="Try my projects"></a> <a href="https://www.linkedin.com/in/mohamed-el-agamawy-555226182"><img src="img/linkedin.webp" height="46" alt="LinkedIn"></a></p>
 
