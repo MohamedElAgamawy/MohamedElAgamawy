@@ -6,18 +6,18 @@ Senior Software Test Engineer in Cairo. I test software for a living, and I buil
 
 [LinkedIn](https://www.linkedin.com/in/mohamed-el-agamawy-555226182)
 
-## University projects
+## Projects
 
-New versions of what I built at Ain Shams University. Click a picture to try it.
+Click a picture to try it.
 
 | | |
 | --- | --- |
 | [![Cairo transport guide](https://mohamedelagamawy.github.io/img/transport.webp)](https://mohamedelagamawy.github.io/demos/transport/) | [![Online shop](https://mohamedelagamawy.github.io/img/shop.webp)](https://mohamedelagamawy.github.io/demos/shop/) |
-| **Cairo transport guide**: plan a trip and ride along on a 3D map. [Code](https://github.com/MohamedElAgamawy/cairo-transport-guide) | **Online shop**: voice search, QR codes and delivery on a map. [Code](https://github.com/MohamedElAgamawy/online-shop) |
+| **Cairo transport guide** (graduation project): plan a trip and ride along on a 3D map. [Code](https://github.com/MohamedElAgamawy/cairo-transport-guide) | **Online shop**: voice search, QR codes and delivery on a map. [Code](https://github.com/MohamedElAgamawy/online-shop) |
 | [![Museum desk](https://mohamedelagamawy.github.io/img/museum.webp)](https://mohamedelagamawy.github.io/demos/museum/) | [![Logic lab](https://mohamedelagamawy.github.io/img/logic-lab.webp)](https://mohamedelagamawy.github.io/demos/logic-lab/) |
 | **Museum desk**: sell tickets and scan them at the door. [Code](https://github.com/MohamedElAgamawy/museum-desk) | **Logic lab**: build circuits and watch the signals move. [Code](https://github.com/MohamedElAgamawy/logic-lab) |
 | [![FCIS Gym](https://mohamedelagamawy.github.io/img/gym.webp)](https://mohamedelagamawy.github.io/demos/gym/) | [![Frogger 3D](https://mohamedelagamawy.github.io/img/games.webp)](https://mohamedelagamawy.github.io/demos/games/) |
-| **FCIS Gym**: load a 3D barbell and book classes. [Code](https://github.com/MohamedElAgamawy/fcis-gym) | **Frogger 3D**, fable search, image resizer and cipher lab. [Code](https://github.com/MohamedElAgamawy/university-projects) |
+| **FCIS Gym**: load a 3D barbell and book classes. [Code](https://github.com/MohamedElAgamawy/fcis-gym) | **Frogger 3D**, fable search, image resizer and cipher lab. [Code](https://github.com/MohamedElAgamawy/more-projects) |
 
 ## Testing and Python
 
