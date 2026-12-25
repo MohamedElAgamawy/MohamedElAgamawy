@@ -4,6 +4,8 @@ Senior Software Test Engineer in Cairo. I test software for a living, and I buil
 
 **[Try all my projects in your browser](https://mohamedelagamawy.github.io)** (also in Arabic)
 
+[LinkedIn](https://www.linkedin.com/in/mohamed-el-agamawy-555226182)
+
 ## University projects
 
 New versions of what I built at Ain Shams University. Click a picture to try it.
