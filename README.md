@@ -1,6 +1,8 @@
 # Mohamed El Agamawy
 
-Senior Software Test Engineer in Cairo. I test software for a living, and I build it too.
+**Senior Software Test Engineer in Cairo**
+
+I find the bugs before your customers do. I automate browser tests with Playwright, Selenium and Cucumber, test APIs with Rest Assured, and check speed with JMeter. I'm ISTQB certified, and I build web apps too: every project below is live, so try them.
 
 **[Try all my projects in your browser](https://mohamedelagamawy.github.io)** (also in Arabic)
 
