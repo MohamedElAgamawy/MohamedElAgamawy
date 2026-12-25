@@ -1,36 +1,21 @@
-# Mohamed El Agamawy
+<a href="https://mohamedelagamawy.github.io/"><img src="img/banner.webp" width="100%" alt="Mohamed El Agamawy, Senior Software Test Engineer in Cairo. Playwright, Selenium, Cucumber, Java, TestNG, Rest Assured, JMeter, Postman, Python, TypeScript"></a>
 
-**Senior Software Test Engineer in Cairo**
+<p><a href="https://mohamedelagamawy.github.io/"><img src="img/portfolio.webp" height="46" alt="Try my projects"></a> <a href="https://www.linkedin.com/in/mohamed-el-agamawy-555226182"><img src="img/linkedin.webp" height="46" alt="LinkedIn"></a></p>
 
-I find the bugs before your customers do. I automate browser tests with Playwright, Selenium and Cucumber, test APIs with Rest Assured, and check speed with JMeter. I'm ISTQB certified, and I build web apps too: every project below is live, so try them.
-
-**[Try all my projects in your browser](https://mohamedelagamawy.github.io)** (also in Arabic)
-
-[LinkedIn](https://www.linkedin.com/in/mohamed-el-agamawy-555226182)
+I find the bugs before your customers do. I automate browser tests with Playwright, Selenium and Cucumber, test APIs with Rest Assured, and check speed with JMeter. I’m ISTQB certified, and I build web apps too.
 
 ## Projects
 
-Click a picture to try it.
+Every project runs in your browser. Click one to try it.
 
-| | |
-| --- | --- |
-| [![Cairo transport guide](https://mohamedelagamawy.github.io/img/transport.webp)](https://mohamedelagamawy.github.io/demos/transport/) | [![Online shop](https://mohamedelagamawy.github.io/img/shop.webp)](https://mohamedelagamawy.github.io/demos/shop/) |
-| **Cairo transport guide** (graduation project): plan a trip and ride along on a 3D map. [Code](https://github.com/MohamedElAgamawy/cairo-transport-guide) | **Online shop**: voice search, QR codes and delivery on a map. [Code](https://github.com/MohamedElAgamawy/online-shop) |
-| [![Museum desk](https://mohamedelagamawy.github.io/img/museum.webp)](https://mohamedelagamawy.github.io/demos/museum/) | [![Logic lab](https://mohamedelagamawy.github.io/img/logic-lab.webp)](https://mohamedelagamawy.github.io/demos/logic-lab/) |
-| **Museum desk**: sell tickets and scan them at the door. [Code](https://github.com/MohamedElAgamawy/museum-desk) | **Logic lab**: build circuits and watch the signals move. [Code](https://github.com/MohamedElAgamawy/logic-lab) |
-| [![FCIS Gym](https://mohamedelagamawy.github.io/img/gym.webp)](https://mohamedelagamawy.github.io/demos/gym/) | [![Frogger 3D](https://mohamedelagamawy.github.io/img/games.webp)](https://mohamedelagamawy.github.io/demos/games/) |
-| **FCIS Gym**: load a 3D barbell and book classes. [Code](https://github.com/MohamedElAgamawy/fcis-gym) | **Frogger 3D**: cross the road and the river. [Code](https://github.com/MohamedElAgamawy/frogger-3d) |
-| [![Fable search](https://mohamedelagamawy.github.io/img/search.webp)](https://mohamedelagamawy.github.io/demos/search/) | [![Smart image resizer](https://mohamedelagamawy.github.io/img/resize.webp)](https://mohamedelagamawy.github.io/demos/resize/) |
-| **Fable search**: find a story from a few words. [Code](https://github.com/MohamedElAgamawy/fable-search) | **Image resizer**: make a photo narrower without squashing it. [Code](https://github.com/MohamedElAgamawy/image-resizer) |
-| [![Cipher lab](https://mohamedelagamawy.github.io/img/ciphers.webp)](https://mohamedelagamawy.github.io/demos/ciphers/) | [![Catering order](https://mohamedelagamawy.github.io/img/food-order.webp)](https://mohamedelagamawy.github.io/demos/food-order/) |
-| **Cipher lab**: encode, decode and break secret messages. [Code](https://github.com/MohamedElAgamawy/cipher-lab) | **Catering order**: my Java program, fixed and tested. [Code](https://github.com/MohamedElAgamawy/food-catering-java) |
+<p><a href="https://mohamedelagamawy.github.io/demos/transport/"><img src="img/transport.webp" width="99%" alt="Cairo transport guide, my graduation project: plan a trip"></a></p>
+<p><a href="https://mohamedelagamawy.github.io/demos/test-report/"><img src="img/test-report.webp" width="99%" alt="Automated browser tests: read the report"></a></p>
+<p><a href="https://mohamedelagamawy.github.io/demos/shop/"><img src="img/shop.webp" width="49%" alt="Online shop"></a> <a href="https://mohamedelagamawy.github.io/demos/museum/"><img src="img/museum.webp" width="49%" alt="Museum desk"></a></p>
+<p><a href="https://mohamedelagamawy.github.io/demos/logic-lab/"><img src="img/logic-lab.webp" width="49%" alt="Logic lab"></a> <a href="https://mohamedelagamawy.github.io/demos/gym/"><img src="img/gym.webp" width="49%" alt="FCIS Gym"></a></p>
+<p><a href="https://mohamedelagamawy.github.io/demos/games/"><img src="img/games.webp" width="49%" alt="Frogger 3D"></a> <a href="https://mohamedelagamawy.github.io/demos/search/"><img src="img/search.webp" width="49%" alt="Fable search"></a></p>
+<p><a href="https://mohamedelagamawy.github.io/demos/resize/"><img src="img/resize.webp" width="49%" alt="Smart image resizer"></a> <a href="https://mohamedelagamawy.github.io/demos/ciphers/"><img src="img/ciphers.webp" width="49%" alt="Cipher lab"></a></p>
+<p><a href="https://mohamedelagamawy.github.io/demos/food-order/"><img src="img/food-order.webp" width="49%" alt="Catering order"></a> <a href="https://mohamedelagamawy.github.io/demos/order-cleanup/"><img src="img/order-cleanup.webp" width="49%" alt="Order data cleanup"></a></p>
 
-## Testing and Python
+**The code:** [Cairo transport guide](https://github.com/MohamedElAgamawy/cairo-transport-guide), [Browser tests](https://github.com/MohamedElAgamawy/selenium-cucumber-tests), [Online shop](https://github.com/MohamedElAgamawy/online-shop), [Museum desk](https://github.com/MohamedElAgamawy/museum-desk), [Logic lab](https://github.com/MohamedElAgamawy/logic-lab), [FCIS Gym](https://github.com/MohamedElAgamawy/fcis-gym), [Frogger 3D](https://github.com/MohamedElAgamawy/frogger-3d), [Fable search](https://github.com/MohamedElAgamawy/fable-search), [Smart image resizer](https://github.com/MohamedElAgamawy/image-resizer), [Cipher lab](https://github.com/MohamedElAgamawy/cipher-lab), [Catering order](https://github.com/MohamedElAgamawy/food-catering-java), [Order data cleanup](https://github.com/MohamedElAgamawy/mohamedelagamawy.github.io/tree/main/demos/order-cleanup).
 
-- [Browser tests in Java](https://github.com/MohamedElAgamawy/selenium-cucumber-tests) with Selenium, Cucumber and TestNG, and their [latest report](https://mohamedelagamawy.github.io/demos/test-report/)
-- [Food catering](https://github.com/MohamedElAgamawy/food-catering-java), an old Java exercise with its bugs fixed and tested
-- [Order data cleanup](https://mohamedelagamawy.github.io/demos/order-cleanup/): Python that turns messy orders into an Excel report
-
-At work I write BDD scenarios in Gherkin and Java, API tests with Rest Assured and performance tests with JMeter. I'm an ISTQB Certified Tester (Foundation Level) with a B.Sc. in Computer and Information Science from Ain Shams University.
-
-My personal projects here were made with AI assistance and sample data.
+<sub>My personal projects here were made with AI assistance and sample data.</sub>
