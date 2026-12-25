@@ -19,7 +19,11 @@ Click a picture to try it.
 | [![Museum desk](https://mohamedelagamawy.github.io/img/museum.webp)](https://mohamedelagamawy.github.io/demos/museum/) | [![Logic lab](https://mohamedelagamawy.github.io/img/logic-lab.webp)](https://mohamedelagamawy.github.io/demos/logic-lab/) |
 | **Museum desk**: sell tickets and scan them at the door. [Code](https://github.com/MohamedElAgamawy/museum-desk) | **Logic lab**: build circuits and watch the signals move. [Code](https://github.com/MohamedElAgamawy/logic-lab) |
 | [![FCIS Gym](https://mohamedelagamawy.github.io/img/gym.webp)](https://mohamedelagamawy.github.io/demos/gym/) | [![Frogger 3D](https://mohamedelagamawy.github.io/img/games.webp)](https://mohamedelagamawy.github.io/demos/games/) |
-| **FCIS Gym**: load a 3D barbell and book classes. [Code](https://github.com/MohamedElAgamawy/fcis-gym) | **Frogger 3D**, fable search, image resizer and cipher lab. [Code](https://github.com/MohamedElAgamawy/more-projects) |
+| **FCIS Gym**: load a 3D barbell and book classes. [Code](https://github.com/MohamedElAgamawy/fcis-gym) | **Frogger 3D**: cross the road and the river. [Code](https://github.com/MohamedElAgamawy/frogger-3d) |
+| [![Fable search](https://mohamedelagamawy.github.io/img/search.webp)](https://mohamedelagamawy.github.io/demos/search/) | [![Smart image resizer](https://mohamedelagamawy.github.io/img/resize.webp)](https://mohamedelagamawy.github.io/demos/resize/) |
+| **Fable search**: find a story from a few words. [Code](https://github.com/MohamedElAgamawy/fable-search) | **Image resizer**: make a photo narrower without squashing it. [Code](https://github.com/MohamedElAgamawy/image-resizer) |
+| [![Cipher lab](https://mohamedelagamawy.github.io/img/ciphers.webp)](https://mohamedelagamawy.github.io/demos/ciphers/) | [![Catering order](https://mohamedelagamawy.github.io/img/food-order.webp)](https://mohamedelagamawy.github.io/demos/food-order/) |
+| **Cipher lab**: encode, decode and break secret messages. [Code](https://github.com/MohamedElAgamawy/cipher-lab) | **Catering order**: my Java program, fixed and tested. [Code](https://github.com/MohamedElAgamawy/food-catering-java) |
 
 ## Testing and Python
 
